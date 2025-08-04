@@ -1,0 +1,38 @@
+.tt-header {
+  background: #1a1a1a;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.tt-logo-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.tt-logo {
+  height: 60px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  background: #fff;
+  padding: 4px;
+}
+.tt-nav {
+  display: flex;
+  gap: 2rem;
+}
+.tt-nav a {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+}
+.tt-nav a:hover {
+  background: #fff;
+  color: #b8860b;
+} 

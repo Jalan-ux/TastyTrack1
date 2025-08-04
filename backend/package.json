@@ -1,0 +1,34 @@
+{
+  "name": "tasty-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:auth": "jest auth.test.js",
+    "test:menu": "jest menu.test.js",
+    "test:booking": "jest booking.test.js",
+    "test:order": "jest order.test.js",
+    "test:offers": "jest offers.test.js",
+    "test:membership": "jest membership.test.js",
+    "test:admin": "jest admin.test.js",
+    "test:integration": "jest index.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.14.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 10000
+  }
+}

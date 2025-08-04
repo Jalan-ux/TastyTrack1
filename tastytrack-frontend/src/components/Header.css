@@ -1,0 +1,95 @@
+.tt-header {
+    background: #1a1a1a;
+    padding: 0.5rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    width: 100%;
+    min-width: 0;
+}
+.tt-logo-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1536px;
+    margin: 0 auto;
+    padding: 0 3.5rem 0 2rem;
+}
+  .tt-logo {
+    height: 60px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    background: #fff;
+    padding: 4px;
+  }
+  .tt-nav {
+    display: flex;
+    gap: 1.5rem;
+    position: relative;
+}
+  .tt-nav a {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+  }
+  .tt-nav a:hover {
+    background: #fff;
+    color: #b8860b;
+  }
+  .tt-nav a:last-child {
+    margin-right: 2.5rem;
+}
+.tt-account-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-left: 2.5rem;
+}
+.tt-account-info {
+  background: #2d2100;
+  border-radius: 10px;
+  padding: 10px 18px 8px 18px;
+  margin-bottom: 4px;
+  box-shadow: 0 2px 8px #b8860b22;
+  min-width: 180px;
+}
+.tt-account-btn, .tt-logout-btn {
+  background: linear-gradient(90deg, #b8860b 60%, #e5d6b2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 7px 18px;
+  margin-top: 2px;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+  box-shadow: 0 1px 6px #b8860b22;
+}
+.tt-account-btn:hover, .tt-logout-btn:hover {
+  background: #fff;
+  color: #b8860b;
+}
+.tt-order-history-modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.18);
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tt-order-history-content {
+  background: #fffbe9;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px #b8860b22;
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  min-width: 340px;
+  max-width: 95vw;
+  min-height: 180px;
+  position: relative;
+}
